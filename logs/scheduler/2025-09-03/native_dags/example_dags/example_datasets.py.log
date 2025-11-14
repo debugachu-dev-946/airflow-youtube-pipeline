@@ -1,0 +1,152 @@
+[2025-09-04T01:16:59.690+0500] {processor.py:161} INFO - Started process (PID=10108) to work on /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_datasets.py
+[2025-09-04T01:16:59.691+0500] {processor.py:830} INFO - Processing file /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_datasets.py for tasks to queue
+[2025-09-04T01:16:59.692+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.691+0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_datasets.py
+[2025-09-04T01:16:59.746+0500] {processor.py:840} INFO - DAG(s) 'dataset_consumes_1', 'consume_1_and_2_with_dataset_expressions', 'dataset_produces_1', 'conditional_dataset_and_time_based_timetable', 'dataset_consumes_unknown_never_scheduled', 'consume_1_or_both_2_and_3_with_dataset_expressions', 'consume_1_or_2_with_dataset_expressions', 'dataset_consumes_1_and_2', 'dataset_produces_2', 'dataset_consumes_1_never_scheduled' retrieved from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_datasets.py
+[2025-09-04T01:16:59.860+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.860+0500] {override.py:1829} INFO - Created Permission View: can read on DAG:dataset_consumes_1
+[2025-09-04T01:16:59.863+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.863+0500] {override.py:1829} INFO - Created Permission View: can edit on DAG:dataset_consumes_1
+[2025-09-04T01:16:59.866+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.866+0500] {override.py:1829} INFO - Created Permission View: can delete on DAG:dataset_consumes_1
+[2025-09-04T01:16:59.871+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.871+0500] {override.py:1829} INFO - Created Permission View: can read on DAG:consume_1_and_2_with_dataset_expressions
+[2025-09-04T01:16:59.873+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.873+0500] {override.py:1829} INFO - Created Permission View: can edit on DAG:consume_1_and_2_with_dataset_expressions
+[2025-09-04T01:16:59.875+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.875+0500] {override.py:1829} INFO - Created Permission View: can delete on DAG:consume_1_and_2_with_dataset_expressions
+[2025-09-04T01:16:59.880+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.880+0500] {override.py:1829} INFO - Created Permission View: can read on DAG:dataset_produces_1
+[2025-09-04T01:16:59.882+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.882+0500] {override.py:1829} INFO - Created Permission View: can edit on DAG:dataset_produces_1
+[2025-09-04T01:16:59.884+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.884+0500] {override.py:1829} INFO - Created Permission View: can delete on DAG:dataset_produces_1
+[2025-09-04T01:16:59.888+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.888+0500] {override.py:1829} INFO - Created Permission View: can read on DAG:conditional_dataset_and_time_based_timetable
+[2025-09-04T01:16:59.890+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.890+0500] {override.py:1829} INFO - Created Permission View: can edit on DAG:conditional_dataset_and_time_based_timetable
+[2025-09-04T01:16:59.893+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.892+0500] {override.py:1829} INFO - Created Permission View: can delete on DAG:conditional_dataset_and_time_based_timetable
+[2025-09-04T01:16:59.897+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.897+0500] {override.py:1829} INFO - Created Permission View: can read on DAG:dataset_consumes_unknown_never_scheduled
+[2025-09-04T01:16:59.899+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.899+0500] {override.py:1829} INFO - Created Permission View: can edit on DAG:dataset_consumes_unknown_never_scheduled
+[2025-09-04T01:16:59.901+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.901+0500] {override.py:1829} INFO - Created Permission View: can delete on DAG:dataset_consumes_unknown_never_scheduled
+[2025-09-04T01:16:59.906+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.906+0500] {override.py:1829} INFO - Created Permission View: can read on DAG:consume_1_or_both_2_and_3_with_dataset_expressions
+[2025-09-04T01:16:59.908+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.908+0500] {override.py:1829} INFO - Created Permission View: can edit on DAG:consume_1_or_both_2_and_3_with_dataset_expressions
+[2025-09-04T01:16:59.911+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.911+0500] {override.py:1829} INFO - Created Permission View: can delete on DAG:consume_1_or_both_2_and_3_with_dataset_expressions
+[2025-09-04T01:16:59.915+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.915+0500] {override.py:1829} INFO - Created Permission View: can read on DAG:consume_1_or_2_with_dataset_expressions
+[2025-09-04T01:16:59.918+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.918+0500] {override.py:1829} INFO - Created Permission View: can edit on DAG:consume_1_or_2_with_dataset_expressions
+[2025-09-04T01:16:59.920+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.920+0500] {override.py:1829} INFO - Created Permission View: can delete on DAG:consume_1_or_2_with_dataset_expressions
+[2025-09-04T01:16:59.925+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.925+0500] {override.py:1829} INFO - Created Permission View: can read on DAG:dataset_consumes_1_and_2
+[2025-09-04T01:16:59.927+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.927+0500] {override.py:1829} INFO - Created Permission View: can edit on DAG:dataset_consumes_1_and_2
+[2025-09-04T01:16:59.930+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.929+0500] {override.py:1829} INFO - Created Permission View: can delete on DAG:dataset_consumes_1_and_2
+[2025-09-04T01:16:59.934+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.934+0500] {override.py:1829} INFO - Created Permission View: can read on DAG:dataset_produces_2
+[2025-09-04T01:16:59.936+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.936+0500] {override.py:1829} INFO - Created Permission View: can edit on DAG:dataset_produces_2
+[2025-09-04T01:16:59.939+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.939+0500] {override.py:1829} INFO - Created Permission View: can delete on DAG:dataset_produces_2
+[2025-09-04T01:16:59.943+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.943+0500] {override.py:1829} INFO - Created Permission View: can read on DAG:dataset_consumes_1_never_scheduled
+[2025-09-04T01:16:59.945+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.945+0500] {override.py:1829} INFO - Created Permission View: can edit on DAG:dataset_consumes_1_never_scheduled
+[2025-09-04T01:16:59.948+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.948+0500] {override.py:1829} INFO - Created Permission View: can delete on DAG:dataset_consumes_1_never_scheduled
+[2025-09-04T01:16:59.948+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.948+0500] {dag.py:3096} INFO - Sync 10 DAGs
+[2025-09-04T01:16:59.953+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.952+0500] {dag.py:3118} INFO - Creating ORM DAG for consume_1_and_2_with_dataset_expressions
+[2025-09-04T01:16:59.953+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.953+0500] {dag.py:3118} INFO - Creating ORM DAG for dataset_consumes_1
+[2025-09-04T01:16:59.953+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.953+0500] {dag.py:3118} INFO - Creating ORM DAG for dataset_consumes_unknown_never_scheduled
+[2025-09-04T01:16:59.953+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.953+0500] {dag.py:3118} INFO - Creating ORM DAG for consume_1_or_both_2_and_3_with_dataset_expressions
+[2025-09-04T01:16:59.954+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.953+0500] {dag.py:3118} INFO - Creating ORM DAG for dataset_consumes_1_never_scheduled
+[2025-09-04T01:16:59.954+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.954+0500] {dag.py:3118} INFO - Creating ORM DAG for conditional_dataset_and_time_based_timetable
+[2025-09-04T01:16:59.954+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.954+0500] {dag.py:3118} INFO - Creating ORM DAG for dataset_produces_1
+[2025-09-04T01:16:59.954+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.954+0500] {dag.py:3118} INFO - Creating ORM DAG for consume_1_or_2_with_dataset_expressions
+[2025-09-04T01:16:59.954+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.954+0500] {dag.py:3118} INFO - Creating ORM DAG for dataset_produces_2
+[2025-09-04T01:16:59.955+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.955+0500] {dag.py:3118} INFO - Creating ORM DAG for dataset_consumes_1_and_2
+[2025-09-04T01:16:59.959+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.959+0500] {dag.py:3954} INFO - Setting next_dagrun for conditional_dataset_and_time_based_timetable to 2025-09-03 01:00:00+00:00, run_after=2025-09-03 01:00:00+00:00
+[2025-09-04T01:16:59.959+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.959+0500] {dag.py:3954} INFO - Setting next_dagrun for consume_1_and_2_with_dataset_expressions to None, run_after=None
+[2025-09-04T01:16:59.959+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.959+0500] {dag.py:3954} INFO - Setting next_dagrun for consume_1_or_2_with_dataset_expressions to None, run_after=None
+[2025-09-04T01:16:59.959+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.959+0500] {dag.py:3954} INFO - Setting next_dagrun for consume_1_or_both_2_and_3_with_dataset_expressions to None, run_after=None
+[2025-09-04T01:16:59.960+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.959+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_consumes_1 to None, run_after=None
+[2025-09-04T01:16:59.960+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.960+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_consumes_1_and_2 to None, run_after=None
+[2025-09-04T01:16:59.960+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.960+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_consumes_1_never_scheduled to None, run_after=None
+[2025-09-04T01:16:59.960+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.960+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_consumes_unknown_never_scheduled to None, run_after=None
+[2025-09-04T01:16:59.961+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.961+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_produces_1 to 2025-09-02 00:00:00+00:00, run_after=2025-09-03 00:00:00+00:00
+[2025-09-04T01:16:59.961+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.961+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_produces_2 to None, run_after=None
+[2025-09-04T01:16:59.982+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.972+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/fetcher/youtube_fetcher.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/fetcher/youtube_fetcher.py", line 3, in <module>
+    from plugins.utils.config import CONFIG as Config
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:16:59.991+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.983+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/utils/db.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/utils/db.py", line 3, in <module>
+    from plugins.utils.config import CONFIG
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:17:00.002+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:59.992+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/utils/logger.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 846, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 983, in get_code
+  File "<frozen importlib._bootstrap_external>", line 913, in source_to_code
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/utils/logger.py", line 4
+    def get_logger(name: str, level: int = logging.INFO) -> logging.Logger
+                                                                          ^
+SyntaxError: invalid syntax
+[2025-09-04T01:17:00.011+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:17:00.003+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/models/youtube_trending.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/models/youtube_trending.py", line 2, in <module>
+    from plugins.utils.db import Base
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:17:00.215+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:17:00.205+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/storage/psql_writer.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/storage/psql_writer.py", line 3, in <module>
+    from plugins.utils.db import SessionLocal
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:17:00.223+0500] {processor.py:183} INFO - Processing /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_datasets.py took 0.535 seconds
+[2025-09-04T01:19:46.879+0500] {processor.py:161} INFO - Started process (PID=12245) to work on /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_datasets.py
+[2025-09-04T01:19:46.881+0500] {processor.py:830} INFO - Processing file /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_datasets.py for tasks to queue
+[2025-09-04T01:19:46.881+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:46.881+0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_datasets.py
+[2025-09-04T01:19:46.932+0500] {processor.py:840} INFO - DAG(s) 'dataset_consumes_unknown_never_scheduled', 'consume_1_or_both_2_and_3_with_dataset_expressions', 'conditional_dataset_and_time_based_timetable', 'dataset_consumes_1_never_scheduled', 'dataset_produces_2', 'consume_1_and_2_with_dataset_expressions', 'dataset_produces_1', 'dataset_consumes_1', 'dataset_consumes_1_and_2', 'consume_1_or_2_with_dataset_expressions' retrieved from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_datasets.py
+[2025-09-04T01:19:47.067+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:47.067+0500] {dag.py:3096} INFO - Sync 10 DAGs
+[2025-09-04T01:19:47.076+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:47.076+0500] {dag.py:3954} INFO - Setting next_dagrun for conditional_dataset_and_time_based_timetable to 2025-09-03 01:00:00+00:00, run_after=2025-09-03 01:00:00+00:00
+[2025-09-04T01:19:47.077+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:47.077+0500] {dag.py:3954} INFO - Setting next_dagrun for consume_1_and_2_with_dataset_expressions to None, run_after=None
+[2025-09-04T01:19:47.078+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:47.077+0500] {dag.py:3954} INFO - Setting next_dagrun for consume_1_or_2_with_dataset_expressions to None, run_after=None
+[2025-09-04T01:19:47.078+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:47.078+0500] {dag.py:3954} INFO - Setting next_dagrun for consume_1_or_both_2_and_3_with_dataset_expressions to None, run_after=None
+[2025-09-04T01:19:47.078+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:47.078+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_consumes_1 to None, run_after=None
+[2025-09-04T01:19:47.079+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:47.079+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_consumes_1_and_2 to None, run_after=None
+[2025-09-04T01:19:47.079+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:47.079+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_consumes_1_never_scheduled to None, run_after=None
+[2025-09-04T01:19:47.079+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:47.079+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_consumes_unknown_never_scheduled to None, run_after=None
+[2025-09-04T01:19:47.080+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:47.080+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_produces_1 to 2025-09-02 00:00:00+00:00, run_after=2025-09-03 00:00:00+00:00
+[2025-09-04T01:19:47.081+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:47.081+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_produces_2 to None, run_after=None
+[2025-09-04T01:19:47.094+0500] {processor.py:183} INFO - Processing /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_datasets.py took 0.216 seconds
+[2025-09-04T01:22:40.376+0500] {processor.py:161} INFO - Started process (PID=14471) to work on /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_datasets.py
+[2025-09-04T01:22:40.378+0500] {processor.py:830} INFO - Processing file /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_datasets.py for tasks to queue
+[2025-09-04T01:22:40.379+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:40.379+0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_datasets.py
+[2025-09-04T01:22:40.431+0500] {processor.py:840} INFO - DAG(s) 'conditional_dataset_and_time_based_timetable', 'dataset_produces_2', 'dataset_consumes_unknown_never_scheduled', 'dataset_consumes_1_and_2', 'dataset_produces_1', 'consume_1_or_2_with_dataset_expressions', 'dataset_consumes_1', 'dataset_consumes_1_never_scheduled', 'consume_1_and_2_with_dataset_expressions', 'consume_1_or_both_2_and_3_with_dataset_expressions' retrieved from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_datasets.py
+[2025-09-04T01:22:40.584+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:40.584+0500] {dag.py:3096} INFO - Sync 10 DAGs
+[2025-09-04T01:22:40.595+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:40.594+0500] {dag.py:3954} INFO - Setting next_dagrun for conditional_dataset_and_time_based_timetable to 2025-09-03 01:00:00+00:00, run_after=2025-09-03 01:00:00+00:00
+[2025-09-04T01:22:40.596+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:40.596+0500] {dag.py:3954} INFO - Setting next_dagrun for consume_1_and_2_with_dataset_expressions to None, run_after=None
+[2025-09-04T01:22:40.596+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:40.596+0500] {dag.py:3954} INFO - Setting next_dagrun for consume_1_or_2_with_dataset_expressions to None, run_after=None
+[2025-09-04T01:22:40.597+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:40.597+0500] {dag.py:3954} INFO - Setting next_dagrun for consume_1_or_both_2_and_3_with_dataset_expressions to None, run_after=None
+[2025-09-04T01:22:40.597+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:40.597+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_consumes_1 to None, run_after=None
+[2025-09-04T01:22:40.597+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:40.597+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_consumes_1_and_2 to None, run_after=None
+[2025-09-04T01:22:40.598+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:40.598+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_consumes_1_never_scheduled to None, run_after=None
+[2025-09-04T01:22:40.598+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:40.598+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_consumes_unknown_never_scheduled to None, run_after=None
+[2025-09-04T01:22:40.600+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:40.600+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_produces_1 to 2025-09-02 00:00:00+00:00, run_after=2025-09-03 00:00:00+00:00
+[2025-09-04T01:22:40.600+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:40.600+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_produces_2 to None, run_after=None
+[2025-09-04T01:22:40.615+0500] {processor.py:183} INFO - Processing /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_datasets.py took 0.240 seconds
+[2025-09-04T01:26:43.001+0500] {processor.py:161} INFO - Started process (PID=17503) to work on /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_datasets.py
+[2025-09-04T01:26:43.003+0500] {processor.py:830} INFO - Processing file /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_datasets.py for tasks to queue
+[2025-09-04T01:26:43.003+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:43.003+0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_datasets.py
+[2025-09-04T01:26:43.057+0500] {processor.py:840} INFO - DAG(s) 'dataset_produces_2', 'consume_1_or_both_2_and_3_with_dataset_expressions', 'conditional_dataset_and_time_based_timetable', 'dataset_consumes_1', 'dataset_consumes_unknown_never_scheduled', 'dataset_produces_1', 'dataset_consumes_1_never_scheduled', 'consume_1_or_2_with_dataset_expressions', 'consume_1_and_2_with_dataset_expressions', 'dataset_consumes_1_and_2' retrieved from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_datasets.py
+[2025-09-04T01:26:43.214+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:43.214+0500] {dag.py:3096} INFO - Sync 10 DAGs
+[2025-09-04T01:26:43.225+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:43.224+0500] {dag.py:3954} INFO - Setting next_dagrun for conditional_dataset_and_time_based_timetable to 2025-09-03 01:00:00+00:00, run_after=2025-09-03 01:00:00+00:00
+[2025-09-04T01:26:43.226+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:43.226+0500] {dag.py:3954} INFO - Setting next_dagrun for consume_1_and_2_with_dataset_expressions to None, run_after=None
+[2025-09-04T01:26:43.226+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:43.226+0500] {dag.py:3954} INFO - Setting next_dagrun for consume_1_or_2_with_dataset_expressions to None, run_after=None
+[2025-09-04T01:26:43.227+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:43.227+0500] {dag.py:3954} INFO - Setting next_dagrun for consume_1_or_both_2_and_3_with_dataset_expressions to None, run_after=None
+[2025-09-04T01:26:43.227+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:43.227+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_consumes_1 to None, run_after=None
+[2025-09-04T01:26:43.227+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:43.227+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_consumes_1_and_2 to None, run_after=None
+[2025-09-04T01:26:43.228+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:43.228+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_consumes_1_never_scheduled to None, run_after=None
+[2025-09-04T01:26:43.228+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:43.228+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_consumes_unknown_never_scheduled to None, run_after=None
+[2025-09-04T01:26:43.229+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:43.229+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_produces_1 to 2025-09-02 00:00:00+00:00, run_after=2025-09-03 00:00:00+00:00
+[2025-09-04T01:26:43.230+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:43.230+0500] {dag.py:3954} INFO - Setting next_dagrun for dataset_produces_2 to None, run_after=None
+[2025-09-04T01:26:43.245+0500] {processor.py:183} INFO - Processing /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_datasets.py took 0.245 seconds

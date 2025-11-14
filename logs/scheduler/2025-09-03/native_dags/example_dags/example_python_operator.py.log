@@ -1,0 +1,76 @@
+[2025-09-04T01:16:34.459+0500] {processor.py:161} INFO - Started process (PID=9755) to work on /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:16:34.460+0500] {processor.py:830} INFO - Processing file /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-04T01:16:34.461+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:34.461+0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:16:34.475+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:34.474+0500] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2025-09-04T01:16:34.476+0500] {processor.py:840} INFO - DAG(s) 'example_python_operator' retrieved from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:16:34.583+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:34.583+0500] {override.py:1829} INFO - Created Permission View: can edit on DAG:example_python_operator
+[2025-09-04T01:16:34.588+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:34.588+0500] {override.py:1829} INFO - Created Permission View: can read on DAG:example_python_operator
+[2025-09-04T01:16:34.590+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:34.590+0500] {override.py:1829} INFO - Created Permission View: can delete on DAG:example_python_operator
+[2025-09-04T01:16:34.590+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:34.590+0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-04T01:16:34.595+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:34.595+0500] {dag.py:3118} INFO - Creating ORM DAG for example_python_operator
+[2025-09-04T01:16:34.595+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:34.595+0500] {dag.py:3954} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-04T01:16:34.603+0500] {processor.py:183} INFO - Processing /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py took 0.145 seconds
+[2025-09-04T01:17:57.560+0500] {processor.py:161} INFO - Started process (PID=10941) to work on /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:17:57.563+0500] {processor.py:830} INFO - Processing file /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-04T01:17:57.563+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:17:57.563+0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:17:57.577+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:17:57.577+0500] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2025-09-04T01:17:57.579+0500] {processor.py:840} INFO - DAG(s) 'example_python_operator' retrieved from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:17:57.695+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:17:57.694+0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-04T01:17:57.701+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:17:57.701+0500] {dag.py:3954} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-04T01:17:57.710+0500] {processor.py:183} INFO - Processing /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py took 0.151 seconds
+[2025-09-04T01:19:21.119+0500] {processor.py:161} INFO - Started process (PID=11949) to work on /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:19:21.121+0500] {processor.py:830} INFO - Processing file /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-04T01:19:21.121+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:21.121+0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:19:21.133+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:21.133+0500] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2025-09-04T01:19:21.135+0500] {processor.py:840} INFO - DAG(s) 'example_python_operator' retrieved from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:19:21.239+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:21.239+0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-04T01:19:21.244+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:21.244+0500] {dag.py:3954} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-04T01:19:21.252+0500] {processor.py:183} INFO - Processing /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py took 0.134 seconds
+[2025-09-04T01:20:55.242+0500] {processor.py:161} INFO - Started process (PID=13156) to work on /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:20:55.244+0500] {processor.py:830} INFO - Processing file /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-04T01:20:55.245+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:20:55.245+0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:20:55.259+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:20:55.258+0500] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2025-09-04T01:20:55.260+0500] {processor.py:840} INFO - DAG(s) 'example_python_operator' retrieved from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:20:55.375+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:20:55.375+0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-04T01:20:55.380+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:20:55.380+0500] {dag.py:3954} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-04T01:20:55.389+0500] {processor.py:183} INFO - Processing /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py took 0.149 seconds
+[2025-09-04T01:22:12.734+0500] {processor.py:161} INFO - Started process (PID=14188) to work on /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:22:12.737+0500] {processor.py:830} INFO - Processing file /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-04T01:22:12.737+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:12.737+0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:22:12.750+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:12.750+0500] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2025-09-04T01:22:12.752+0500] {processor.py:840} INFO - DAG(s) 'example_python_operator' retrieved from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:22:12.872+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:12.871+0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-04T01:22:12.876+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:12.876+0500] {dag.py:3954} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-04T01:22:12.884+0500] {processor.py:183} INFO - Processing /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py took 0.151 seconds
+[2025-09-04T01:23:54.633+0500] {processor.py:161} INFO - Started process (PID=15336) to work on /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:23:54.635+0500] {processor.py:830} INFO - Processing file /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-04T01:23:54.635+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:23:54.635+0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:23:54.648+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:23:54.648+0500] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2025-09-04T01:23:54.650+0500] {processor.py:840} INFO - DAG(s) 'example_python_operator' retrieved from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:23:54.722+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:23:54.722+0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-04T01:23:54.728+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:23:54.728+0500] {dag.py:3954} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-04T01:23:54.737+0500] {processor.py:183} INFO - Processing /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py took 0.105 seconds
+[2025-09-04T01:25:00.797+0500] {processor.py:161} INFO - Started process (PID=16215) to work on /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:25:00.799+0500] {processor.py:830} INFO - Processing file /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-04T01:25:00.800+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:25:00.800+0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:25:00.813+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:25:00.813+0500] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2025-09-04T01:25:00.815+0500] {processor.py:840} INFO - DAG(s) 'example_python_operator' retrieved from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:25:00.928+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:25:00.928+0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-04T01:25:00.933+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:25:00.933+0500] {dag.py:3954} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-04T01:25:00.942+0500] {processor.py:183} INFO - Processing /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py took 0.146 seconds
+[2025-09-04T01:26:15.639+0500] {processor.py:161} INFO - Started process (PID=17175) to work on /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:26:15.641+0500] {processor.py:830} INFO - Processing file /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-04T01:26:15.641+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:15.641+0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:26:15.654+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:15.654+0500] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2025-09-04T01:26:15.655+0500] {processor.py:840} INFO - DAG(s) 'example_python_operator' retrieved from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:26:15.761+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:15.760+0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-04T01:26:15.765+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:15.765+0500] {dag.py:3954} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-04T01:26:15.774+0500] {processor.py:183} INFO - Processing /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py took 0.136 seconds
+[2025-09-04T01:27:53.526+0500] {processor.py:161} INFO - Started process (PID=18342) to work on /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:27:53.528+0500] {processor.py:830} INFO - Processing file /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-04T01:27:53.528+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:27:53.528+0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:27:53.540+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:27:53.540+0500] {example_python_operator.py:93} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2025-09-04T01:27:53.542+0500] {processor.py:840} INFO - DAG(s) 'example_python_operator' retrieved from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-04T01:27:53.608+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:27:53.607+0500] {dag.py:3096} INFO - Sync 1 DAGs
+[2025-09-04T01:27:53.612+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:27:53.612+0500] {dag.py:3954} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-04T01:27:53.620+0500] {processor.py:183} INFO - Processing /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_python_operator.py took 0.095 seconds

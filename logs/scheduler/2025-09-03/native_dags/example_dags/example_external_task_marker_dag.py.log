@@ -1,0 +1,240 @@
+[2025-09-04T01:16:51.409+0500] {processor.py:161} INFO - Started process (PID=9980) to work on /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-09-04T01:16:51.411+0500] {processor.py:830} INFO - Processing file /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py for tasks to queue
+[2025-09-04T01:16:51.411+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:51.411+0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-09-04T01:16:51.417+0500] {processor.py:840} INFO - DAG(s) 'example_external_task_marker_parent', 'example_external_task_marker_child' retrieved from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-09-04T01:16:51.533+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:51.532+0500] {override.py:1829} INFO - Created Permission View: can read on DAG:example_external_task_marker_parent
+[2025-09-04T01:16:51.541+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:51.541+0500] {override.py:1829} INFO - Created Permission View: can edit on DAG:example_external_task_marker_parent
+[2025-09-04T01:16:51.544+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:51.544+0500] {override.py:1829} INFO - Created Permission View: can delete on DAG:example_external_task_marker_parent
+[2025-09-04T01:16:51.556+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:51.546+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/fetcher/youtube_fetcher.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/fetcher/youtube_fetcher.py", line 3, in <module>
+    from plugins.utils.config import CONFIG as Config
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:16:51.565+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:51.557+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/utils/db.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/utils/db.py", line 3, in <module>
+    from plugins.utils.config import CONFIG
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:16:51.576+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:51.565+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/utils/logger.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 846, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 983, in get_code
+  File "<frozen importlib._bootstrap_external>", line 913, in source_to_code
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/utils/logger.py", line 4
+    def get_logger(name: str, level: int = logging.INFO) -> logging.Logger
+                                                                          ^
+SyntaxError: invalid syntax
+[2025-09-04T01:16:51.584+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:51.576+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/models/youtube_trending.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/models/youtube_trending.py", line 2, in <module>
+    from plugins.utils.db import Base
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:16:51.780+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:51.768+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/storage/psql_writer.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/storage/psql_writer.py", line 3, in <module>
+    from plugins.utils.db import SessionLocal
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:16:51.793+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:51.793+0500] {override.py:1829} INFO - Created Permission View: can read on DAG:example_external_task_marker_child
+[2025-09-04T01:16:51.796+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:51.796+0500] {override.py:1829} INFO - Created Permission View: can edit on DAG:example_external_task_marker_child
+[2025-09-04T01:16:51.802+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:51.802+0500] {override.py:1829} INFO - Created Permission View: can delete on DAG:example_external_task_marker_child
+[2025-09-04T01:16:51.803+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:51.802+0500] {dag.py:3096} INFO - Sync 2 DAGs
+[2025-09-04T01:16:51.807+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:51.807+0500] {dag.py:3118} INFO - Creating ORM DAG for example_external_task_marker_parent
+[2025-09-04T01:16:51.808+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:51.808+0500] {dag.py:3118} INFO - Creating ORM DAG for example_external_task_marker_child
+[2025-09-04T01:16:51.808+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:51.808+0500] {dag.py:3954} INFO - Setting next_dagrun for example_external_task_marker_child to None, run_after=None
+[2025-09-04T01:16:51.808+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:16:51.808+0500] {dag.py:3954} INFO - Setting next_dagrun for example_external_task_marker_parent to None, run_after=None
+[2025-09-04T01:16:51.816+0500] {processor.py:183} INFO - Processing /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py took 0.408 seconds
+[2025-09-04T01:19:39.756+0500] {processor.py:161} INFO - Started process (PID=12184) to work on /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-09-04T01:19:39.758+0500] {processor.py:830} INFO - Processing file /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py for tasks to queue
+[2025-09-04T01:19:39.758+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:39.758+0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-09-04T01:19:39.765+0500] {processor.py:840} INFO - DAG(s) 'example_external_task_marker_parent', 'example_external_task_marker_child' retrieved from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-09-04T01:19:39.881+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:39.871+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/fetcher/youtube_fetcher.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/fetcher/youtube_fetcher.py", line 3, in <module>
+    from plugins.utils.config import CONFIG as Config
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:19:39.890+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:39.882+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/utils/db.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/utils/db.py", line 3, in <module>
+    from plugins.utils.config import CONFIG
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:19:39.899+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:39.891+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/models/youtube_trending.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/models/youtube_trending.py", line 2, in <module>
+    from plugins.utils.db import Base
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:19:40.211+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:40.197+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/storage/psql_writer.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/storage/psql_writer.py", line 3, in <module>
+    from plugins.utils.db import SessionLocal
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:19:40.223+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:40.223+0500] {dag.py:3096} INFO - Sync 2 DAGs
+[2025-09-04T01:19:40.229+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:40.229+0500] {dag.py:3954} INFO - Setting next_dagrun for example_external_task_marker_child to None, run_after=None
+[2025-09-04T01:19:40.230+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:19:40.230+0500] {dag.py:3954} INFO - Setting next_dagrun for example_external_task_marker_parent to None, run_after=None
+[2025-09-04T01:19:40.239+0500] {processor.py:183} INFO - Processing /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py took 0.485 seconds
+[2025-09-04T01:21:14.126+0500] {processor.py:161} INFO - Started process (PID=13406) to work on /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-09-04T01:21:14.131+0500] {processor.py:830} INFO - Processing file /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py for tasks to queue
+[2025-09-04T01:21:14.132+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:21:14.132+0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-09-04T01:21:14.143+0500] {processor.py:840} INFO - DAG(s) 'example_external_task_marker_parent', 'example_external_task_marker_child' retrieved from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-09-04T01:21:14.341+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:21:14.326+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/fetcher/youtube_fetcher.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/fetcher/youtube_fetcher.py", line 3, in <module>
+    from plugins.utils.config import CONFIG as Config
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:21:14.353+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:21:14.342+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/utils/db.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/utils/db.py", line 3, in <module>
+    from plugins.utils.config import CONFIG
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:21:14.372+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:21:14.356+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/models/youtube_trending.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/models/youtube_trending.py", line 2, in <module>
+    from plugins.utils.db import Base
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:21:14.670+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:21:14.659+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/storage/psql_writer.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/storage/psql_writer.py", line 3, in <module>
+    from plugins.utils.db import SessionLocal
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:21:14.681+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:21:14.681+0500] {dag.py:3096} INFO - Sync 2 DAGs
+[2025-09-04T01:21:14.686+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:21:14.686+0500] {dag.py:3954} INFO - Setting next_dagrun for example_external_task_marker_child to None, run_after=None
+[2025-09-04T01:21:14.687+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:21:14.687+0500] {dag.py:3954} INFO - Setting next_dagrun for example_external_task_marker_parent to None, run_after=None
+[2025-09-04T01:21:14.696+0500] {processor.py:183} INFO - Processing /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py took 0.575 seconds
+[2025-09-04T01:22:32.373+0500] {processor.py:161} INFO - Started process (PID=14372) to work on /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-09-04T01:22:32.375+0500] {processor.py:830} INFO - Processing file /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py for tasks to queue
+[2025-09-04T01:22:32.376+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:32.375+0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-09-04T01:22:32.384+0500] {processor.py:840} INFO - DAG(s) 'example_external_task_marker_child', 'example_external_task_marker_parent' retrieved from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-09-04T01:22:32.447+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:32.435+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/fetcher/youtube_fetcher.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/fetcher/youtube_fetcher.py", line 3, in <module>
+    from plugins.utils.config import CONFIG as Config
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:22:32.456+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:32.448+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/utils/db.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/utils/db.py", line 3, in <module>
+    from plugins.utils.config import CONFIG
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:22:32.466+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:32.457+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/models/youtube_trending.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/models/youtube_trending.py", line 2, in <module>
+    from plugins.utils.db import Base
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:22:32.723+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:32.712+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/storage/psql_writer.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/storage/psql_writer.py", line 3, in <module>
+    from plugins.utils.db import SessionLocal
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:22:32.775+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:32.775+0500] {dag.py:3096} INFO - Sync 2 DAGs
+[2025-09-04T01:22:32.780+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:32.780+0500] {dag.py:3954} INFO - Setting next_dagrun for example_external_task_marker_child to None, run_after=None
+[2025-09-04T01:22:32.781+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:22:32.781+0500] {dag.py:3954} INFO - Setting next_dagrun for example_external_task_marker_parent to None, run_after=None
+[2025-09-04T01:22:32.789+0500] {processor.py:183} INFO - Processing /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py took 0.418 seconds
+[2025-09-04T01:26:35.011+0500] {processor.py:161} INFO - Started process (PID=17408) to work on /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-09-04T01:26:35.013+0500] {processor.py:830} INFO - Processing file /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py for tasks to queue
+[2025-09-04T01:26:35.014+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:35.014+0500] {dagbag.py:545} INFO - Filling up the DagBag from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-09-04T01:26:35.022+0500] {processor.py:840} INFO - DAG(s) 'example_external_task_marker_child', 'example_external_task_marker_parent' retrieved from /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py
+[2025-09-04T01:26:35.083+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:35.072+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/fetcher/youtube_fetcher.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/fetcher/youtube_fetcher.py", line 3, in <module>
+    from plugins.utils.config import CONFIG as Config
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:26:35.093+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:35.084+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/utils/db.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/utils/db.py", line 3, in <module>
+    from plugins.utils.config import CONFIG
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:26:35.102+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:35.094+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/models/youtube_trending.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/models/youtube_trending.py", line 2, in <module>
+    from plugins.utils.db import Base
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:26:35.369+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:35.359+0500] {plugins_manager.py:285} ERROR - Failed to import plugin /Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/storage/psql_writer.py
+Traceback (most recent call last):
+  File "/Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/plugins_manager.py", line 277, in load_plugins_from_plugin_directory
+    loader.exec_module(mod)
+  File "<frozen importlib._bootstrap_external>", line 850, in exec_module
+  File "<frozen importlib._bootstrap>", line 228, in _call_with_frames_removed
+  File "/Users/dev/Desktop/workspace/Data-Engineering/Apache-Airflow/airflow-youtube-pipeline/plugins/storage/psql_writer.py", line 3, in <module>
+    from plugins.utils.db import SessionLocal
+ModuleNotFoundError: No module named 'plugins'
+[2025-09-04T01:26:35.424+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:35.423+0500] {dag.py:3096} INFO - Sync 2 DAGs
+[2025-09-04T01:26:35.429+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:35.429+0500] {dag.py:3954} INFO - Setting next_dagrun for example_external_task_marker_child to None, run_after=None
+[2025-09-04T01:26:35.431+0500] {logging_mixin.py:188} INFO - [2025-09-04T01:26:35.431+0500] {dag.py:3954} INFO - Setting next_dagrun for example_external_task_marker_parent to None, run_after=None
+[2025-09-04T01:26:35.440+0500] {processor.py:183} INFO - Processing /Users/dev/Library/Python/3.9/lib/python/site-packages/airflow/example_dags/example_external_task_marker_dag.py took 0.430 seconds
